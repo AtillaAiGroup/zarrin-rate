@@ -1,20 +1,50 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# zarrin-rate (نرخ زرین)
 
-# Run and deploy your AI Studio app
+**zarrin-rate** is an open-source rate engine for retrieving, processing, and displaying  
+**real-time and historical prices of global currencies and precious metals**.
 
-This contains everything you need to run your app locally.
+The project is designed to be lightweight, accurate, and extensible, making it suitable
+for fintech platforms, dashboards, e-commerce systems, and analytical tools.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1qYTTuu44kcW0vTpK2DGJXCGNkWmLTqci
+---
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  Node.js
+- 📈 Real-time exchange rates for major and minor currencies  
+- 🪙 Precious metals pricing (Gold, Silver, Platinum, Palladium)  
+- 🕒 Historical price tracking  
+- 🌍 Multi-base currency support  
+- 🔌 Clean and simple API design  
+- ⚡ Optimized for performance and scalability  
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🧱 Supported Assets
+
+### Currencies
+- USD, EUR, GBP, AED, TRY, IRR, and more
+
+### Precious Metals
+- Gold (XAU)
+- Silver (XAG)
+- Platinum (XPT)
+- Palladium (XPD)
+
+---
+
+## 🛠️ Use Cases
+
+- Financial dashboards
+- E-commerce pricing engines
+- Trading and monitoring tools
+- Data pipelines and analytics systems
+- Educational and research projects
+
+---
+
+## 🚀 Getting Started
+
+### Installation
+```bash
+git clone https://github.com/your-username/zarrin-rate.git
+cd zarrin-rate
