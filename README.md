@@ -1,50 +1,34 @@
-# zarrin-rate (نرخ زرین)
+# zarrin-rate — نرخ زرین 🪙
 
-**zarrin-rate** is an open-source rate engine for retrieving, processing, and displaying  
-**real-time and historical prices of global currencies and precious metals**.
+Open-source rate engine for **real-time and historical prices of global currencies and precious metals**, built by [AtillAI](https://atillai.ir).
 
-The project is designed to be lightweight, accurate, and extensible, making it suitable
-for fintech platforms, dashboards, e-commerce systems, and analytical tools.
+Lightweight, accurate and extensible — for fintech dashboards, e-commerce pricing, trading monitors and analytics pipelines.
 
----
+## Features
+- 📈 Real-time exchange rates for major and minor currencies
+- 🪙 Precious metals: Gold (XAU), Silver (XAG), Platinum (XPT), Palladium (XPD)
+- 🕒 Historical price tracking
+- 🌍 Multi-base currency support (USD, EUR, GBP, AED, TRY, IRR, …)
+- 🔌 Clean, simple API design
+- ⚡ TypeScript, optimized for performance and scalability
 
-## ✨ Features
-
-- 📈 Real-time exchange rates for major and minor currencies  
-- 🪙 Precious metals pricing (Gold, Silver, Platinum, Palladium)  
-- 🕒 Historical price tracking  
-- 🌍 Multi-base currency support  
-- 🔌 Clean and simple API design  
-- ⚡ Optimized for performance and scalability  
-
----
-
-## 🧱 Supported Assets
-
-### Currencies
-- USD, EUR, GBP, AED, TRY, IRR, and more
-
-### Precious Metals
-- Gold (XAU)
-- Silver (XAG)
-- Platinum (XPT)
-- Palladium (XPD)
-
----
-
-## 🛠️ Use Cases
-
-- Financial dashboards
-- E-commerce pricing engines
-- Trading and monitoring tools
-- Data pipelines and analytics systems
-- Educational and research projects
-
----
-
-## 🚀 Getting Started
-
-### Installation
+## Quick start
 ```bash
-git clone https://github.com/your-username/zarrin-rate.git
+git clone https://github.com/AtillaAiGroup/zarrin-rate.git
 cd zarrin-rate
+npm install
+npm run dev
+```
+
+## Use cases
+Financial dashboards · e-commerce pricing engines · trading & monitoring tools · data pipelines · education & research
+
+## Documentation
+- [API design](docs/api.md)
+- [Contributing](CONTRIBUTING.md)
+
+## Disclaimer
+Rates are informational only and may be delayed or differ between sources. This project is not financial advice; verify prices with your provider before transacting.
+
+## License
+MIT — see [LICENSE](LICENSE). Built by AtillAI (atillai.ir).
