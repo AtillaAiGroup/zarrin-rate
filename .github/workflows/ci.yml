@@ -11,7 +11,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-          cache: npm
-      - run: npm ci || npm install
-      - run: npm run build --if-present
-      - run: npm test --if-present
+          # No lockfile is committed, so setup-node's npm cache cannot be
+          # used (it fails looking for package-lock.json). Re-enable
+          # cache: npm once a lockfile is committed.
+      # No lint/test scripts exist in package.json; install + build is the
+      # real check until they are added.
+      - run: npm install
+      - run: npm run build
