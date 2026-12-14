@@ -4,6 +4,10 @@ Open-source rate engine for **real-time and historical prices of global currenci
 
 Lightweight, accurate and extensible — for fintech dashboards, e-commerce pricing, trading monitors and analytics pipelines.
 
+![zarrin-rate overview — currencies and precious metals rate engine](docs/assets/overview.svg)
+
+![zarrin-rate architecture — fetch, normalize through a pivot, present](docs/assets/architecture.svg)
+
 ## Features
 - 📈 Real-time exchange rates for major and minor currencies
 - 🪙 Precious metals: Gold (XAU), Silver (XAG), Platinum (XPT), Palladium (XPD)
